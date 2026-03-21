@@ -1,0 +1,134 @@
+{
+  "name": "编辑器打开",
+  "description": "编辑器打开",
+  "version": "26.1.22",
+
+    "preload": "preload.js",
+    "main": "index.html",
+    "logo": "logo.png",
+    "platform": ["win32", "darwin", "linux"],
+    "features": [
+        {
+            "code": "vscode-open",
+            "explain": "VSCode 中打开",
+            "cmds": [
+                "vscode",
+                "code",
+                {
+                    "type": "files",
+                    "label": "在 VSCode 中打开"
+                }
+            ]
+        },
+        {
+            "code": "cursor-open",
+            "explain": "Cursor 中打开",
+            "icon": "cursor.png",
+            "cmds": [
+                "cursor",
+                {
+                    "type": "files",
+                    "label": "在 Cursor 中打开"
+                }
+            ]
+        },
+        {
+            "code": "cursor-open-window",
+            "explain": "Cursor 中打开文件夹和文件",
+            "icon": "cursor.png",
+            "cmds": [
+              {
+                "type": "window",
+                "label": "在 Cursor 中打开",
+                "match": {
+                  "app": [
+                    "访达.app",
+                    "Finder.app",
+                    "explorer.exe"
+                  ]
+                }
+              }
+            ]
+        },
+        {
+            "code": "vscode-open-window",
+            "explain": "VSCode 中打开文件夹和文件",
+            "cmds": [
+              {
+                "type": "window",
+                "label": "在 VSCode 中打开",
+                "match": {
+                  "app": [
+                    "访达.app",
+                    "Finder.app",
+                    "explorer.exe"
+                  ]
+                }
+              }
+            ]
+        },
+        {
+            "code": "trae-open",
+            "explain": "TRAE 中打开",
+            "icon": "trae.png",
+            "cmds": [
+                "trae",
+                {
+                    "type": "files",
+                    "label": "在 TRAE 中打开"
+                }
+            ]
+        },
+        {
+            "code": "trae-open-window",
+            "explain": "TRAE 中打开文件夹和文件",
+            "icon": "trae.png",
+            "cmds": [
+              {
+                "type": "window",
+                "label": "在 TRAE 中打开",
+                "match": {
+                  "app": [
+                    "访达.app",
+                    "Finder.app",
+                    "explorer.exe"
+                  ]
+                }
+              }
+            ]
+        },
+        {
+            "code": "antigravity-open",
+            "explain": "Antigravity 中打开",
+            "icon": "antigravity.png",
+            "cmds": [
+                "antigravity",
+                {
+                    "type": "files",
+                    "label": "在 Antigravity 中打开"
+                }
+            ]
+        },
+        {
+            "code": "antigravity-open-window",
+            "explain": "Antigravity 中打开文件夹和文件",
+            "icon": "antigravity.png",
+            "cmds": [
+              {
+                "type": "window",
+                "label": "在 Antigravity 中打开",
+                "match": {
+                  "app": [
+                    "访达.app",
+                    "Finder.app",
+                    "explorer.exe"
+                  ]
+                }
+              }
+            ]
+        }
+    ],
+    "pluginSetting": {
+        "single": true
+    }
+} 
