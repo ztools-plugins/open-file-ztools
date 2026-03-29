@@ -1,7 +1,8 @@
 {
-  "name": "编辑器打开",
-  "description": "编辑器打开",
-  "version": "26.1.22",
+  "name": "open-file",
+  "title": "打开文件插件",
+  "description": "打开文件插件",
+  "version": "26.321.0",
 
     "preload": "preload.js",
     "main": "index.html",
@@ -11,6 +12,7 @@
         {
             "code": "vscode-open",
             "explain": "VSCode 中打开",
+            "mainHide": true,
             "cmds": [
                 "vscode",
                 "code",
@@ -24,6 +26,7 @@
             "code": "cursor-open",
             "explain": "Cursor 中打开",
             "icon": "cursor.png",
+            "mainHide": true,
             "cmds": [
                 "cursor",
                 {
@@ -36,6 +39,7 @@
             "code": "cursor-open-window",
             "explain": "Cursor 中打开文件夹和文件",
             "icon": "cursor.png",
+            "mainHide": true,
             "cmds": [
               {
                 "type": "window",
@@ -53,6 +57,7 @@
         {
             "code": "vscode-open-window",
             "explain": "VSCode 中打开文件夹和文件",
+            "mainHide": true,
             "cmds": [
               {
                 "type": "window",
@@ -71,6 +76,7 @@
             "code": "trae-open",
             "explain": "TRAE 中打开",
             "icon": "trae.png",
+            "mainHide": true,
             "cmds": [
                 "trae",
                 {
@@ -83,6 +89,7 @@
             "code": "trae-open-window",
             "explain": "TRAE 中打开文件夹和文件",
             "icon": "trae.png",
+            "mainHide": true,
             "cmds": [
               {
                 "type": "window",
@@ -101,6 +108,7 @@
             "code": "antigravity-open",
             "explain": "Antigravity 中打开",
             "icon": "antigravity.png",
+            "mainHide": true,
             "cmds": [
                 "antigravity",
                 {
@@ -113,6 +121,7 @@
             "code": "antigravity-open-window",
             "explain": "Antigravity 中打开文件夹和文件",
             "icon": "antigravity.png",
+            "mainHide": true,
             "cmds": [
               {
                 "type": "window",
